@@ -1,0 +1,146 @@
+# Hermes skills
+
+Copied from Peter's Hermes agent install on his PC
+(Hermes Agent 0.21.5+4701.g77e2992, install at AppData/Local/hermes).
+Each folder holds the skill's SKILL.md and its own scripts, references and assets.
+
+- [2o-verification](2o-verification/SKILL.md) — Human verification for AI agents. Submit claims, draft responses, or observation requests to human domain experts via the 2O API. Returns structured verdicts with confidence scores and evidence.
+- [agent-merge-conflict-arbiter](agent-merge-conflict-arbiter/SKILL.md) — Neutral arbiter for merge conflicts between two agents.
+- [agnt-os (AGENT-OS)](agnt-os/SKILL.md) — The operating system layer for AI agents. Routes goals to the right skills. Executes with checkpoints.
+- [airtable](airtable/SKILL.md) — Airtable REST API via curl. Records CRUD, filters, upserts.
+- [antigravity-cli](antigravity-cli/SKILL.md) — Operate the Antigravity CLI (agy): plugins, auth, sandbox.
+- [apple-design](apple-design/SKILL.md) — 苹果设计原则与流体交互动效知识库，源自 WWDC 设计演讲，为 Web 平台翻译的 17 条交互设计原则
+- [apple-notes](apple-notes/SKILL.md) — Manage Apple Notes via memo CLI: create, search, edit.
+- [apple-reminders](apple-reminders/SKILL.md) — Apple Reminders via remindctl: add, list, complete.
+- [approval-gated-agent-deployment](approval-gated-agent-deployment/SKILL.md) — Use when staging an isolated agent before launch.
+- [architecture-diagram](architecture-diagram/SKILL.md) — Dark-themed SVG architecture/cloud/infra diagrams as HTML.
+- [arxiv](arxiv/SKILL.md) — Search arXiv papers by keyword, author, category, or ID.
+- [ascii-video](ascii-video/SKILL.md) — ASCII video: convert video/audio to colored ASCII MP4/GIF.
+- [baoyu-infographic](baoyu-infographic/SKILL.md) — Infographics: 21 layouts x 21 styles (信息图, 可视化).
+- [blocked-page-recovery](blocked-page-recovery/SKILL.md) — Use when a fetch fails: 403/429, paywall, WAF, bot wall.
+- [box](box/SKILL.md) — Box manages cloud files, sharing, search, and metadata.
+- [breakdown](breakdown/SKILL.md) — Pulls a product apart in 3D and labels every piece inside, as a 1080x1920 MP4. Use for /breakdown with a product photo or name, or any ask for an exploded view or teardown animation.
+- [business-validation-sprint](business-validation-sprint/SKILL.md) — Use when validating a business. Build a bounded pilot.
+- [claude-code](claude-code/SKILL.md) — Delegate coding to Claude Code CLI (features, PRs).
+- [claude-design](claude-design/SKILL.md) — Design one-off HTML artifacts (landing, deck, prototype).
+- [codebase-inspection](codebase-inspection/SKILL.md) — Inspect codebases w/ pygount: LOC, languages, ratios.
+- [codex](codex/SKILL.md) — Delegate coding to OpenAI Codex CLI (features, PRs).
+- [cold-email-outreach](cold-email-outreach/SKILL.md) — Use when sending cold outreach that must get replies.
+- [competitor-news-monitor](competitor-news-monitor/SKILL.md) — Watch named companies for material news; cited digests.
+- [computer-use](computer-use/SKILL.md) — Drive the desktop background-first; escalate on signal.
+- [creator-partner-pipeline](creator-partner-pipeline/SKILL.md) — Use when running the creator-partner pipeline end to end.
+- [creator-partner-sourcing](creator-partner-sourcing/SKILL.md) — Use when vetting creators for product partnerships.
+- [design-md](design-md/SKILL.md) — Author/validate/export Google's DESIGN.md token spec files.
+- [document-to-action-items](document-to-action-items/SKILL.md) — Extract cited obligations, deadlines, tasks from documents.
+- [docx](docx/SKILL.md) — Create, read, edit, template, and review Word .docx files.
+- [dogfood](dogfood/SKILL.md) — Exploratory QA of web apps: find bugs, evidence, reports.
+- [ebook-market-research](ebook-market-research/SKILL.md) — Use when planning, pricing, or validating an ebook.
+- [ebook-production-pipeline](ebook-production-pipeline/SKILL.md) — Use when building an ebook file set for publishing.
+- [ebook-profit-playbook](ebook-profit-playbook/SKILL.md) — Use when creating or improving a profitable ebook.
+- [educational-explainer-production](educational-explainer-production/SKILL.md) — Use when planning or piloting educational short videos.
+- [elite-enhancement](elite-enhancement/SKILL.md) — Use when checking and improving visual fidelity.
+- [elite-quality-control](elite-quality-control/SKILL.md) — Use when scoring and blocking defective Shorts edits.
+- [elite-research](elite-research/SKILL.md) — Use when verifying an explainer's claims and evidence.
+- [elite-scriptwriter](elite-scriptwriter/SKILL.md) — Use when writing and timing original Shorts narration.
+- [elite-storyboard](elite-storyboard/SKILL.md) — Use when mapping spoken beats to timed visual scenes.
+- [elite-video-editor](elite-video-editor/SKILL.md) — Use when assembling and checking vertical MP4 edits.
+- [elite-visual-studio](elite-visual-studio/SKILL.md) — Use when planning original 3D assets and motion.
+- [elite-voice-director](elite-voice-director/SKILL.md) — Use when directing and checking expressive narration.
+- [email-inbox-triage](email-inbox-triage/SKILL.md) — Triage an inbox: prioritize threads, draft replies safely.
+- [excalidraw](excalidraw/SKILL.md) — Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).
+- [fastmcp](fastmcp/SKILL.md) — Build, test, and deploy Python MCP servers.
+- [financial-research-qa](financial-research-qa/SKILL.md) — Use when verifying macro data or financial claims.
+- [findmy](findmy/SKILL.md) — Track Apple devices/AirTags via FindMy.app on macOS.
+- [football-market-analysis](football-market-analysis/SKILL.md) — Use for sports odds, basketball totals, and alerts.
+- [forex-trading-desk](forex-trading-desk/SKILL.md) — Use when building or running an automated FX trading desk.
+- [gif-search](gif-search/SKILL.md) — Search/download GIFs from Tenor via curl + jq.
+- [github](github/SKILL.md) — GitHub via gh CLI: PRs, issues, reviews, repos, auth.
+- [google-workspace](google-workspace/SKILL.md) — Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.
+- [graph](graph/SKILL.md) — Turns your numbers into an animated chart video that builds itself on screen (1080x1920 MP4). Use for /graph with numbers, a table or a CSV, or any ask to animate a chart.
+- [grounded-citations](grounded-citations/SKILL.md) — Ground answers and documents in cited, verifiable sources.
+- [hermes-agent](hermes-agent/SKILL.md) — Use, configure, theme, extend, and orchestrate Hermes Agent.
+- [hermes-agent-skill-authoring](hermes-agent-skill-authoring/SKILL.md) — Author in-repo SKILL.md files: frontmatter and structure.
+- [hermes-provider-setup](hermes-provider-setup/SKILL.md) — Configure Hermes LLM providers, endpoints, and aliases.
+- [hermes-runtime-diagnostics](hermes-runtime-diagnostics/SKILL.md) — Use when diagnosing Hermes runtime or reasoning defects.
+- [hermes-setup](hermes-setup/SKILL.md) — Install and configure Hermes Agent.
+- [hermes-setup-windows](hermes-setup-windows/SKILL.md) — Set up Hermes Agent on Windows from a fresh install.
+- [himalaya](himalaya/SKILL.md) — Himalaya CLI: IMAP/SMTP email from terminal.
+- [humanizer](humanizer/SKILL.md) — Humanize text: strip AI-isms and add real voice.
+- [hyperliquid](hyperliquid/SKILL.md) — Hyperliquid market data, account history, trade review.
+- [imessage](imessage/SKILL.md) — Send and receive iMessages/SMS via the imsg CLI on macOS.
+- [inspecting-hermes-desktop-dom](inspecting-hermes-desktop-dom/SKILL.md) — Read the live Hermes desktop DOM/CSS over CDP.
+- [ip-as-logo](ip-as-logo/SKILL.md) — Design minimal cute IP mascot marks readable at 32px.
+- [kill-switch-and-drawdown-circuit-breakers](kill-switch-and-drawdown-circuit-breakers/SKILL.md) — Use when a bot must stop trading for the day on a daily loss limit or drawdown breach: hard, strategy-independent limits that halt new orders and force-flatten. Degraded-condition triggers are capital-preservation-mode-for-degraded-conditions.
+- [llm-wiki](llm-wiki/SKILL.md) — Karpathy's LLM Wiki: build/query interlinked markdown KB.
+- [logged-in-browser-automation](logged-in-browser-automation/SKILL.md) — Use when a page needs the user's login session.
+- [lookahead-bias-elimination](lookahead-bias-elimination/SKILL.md) — Use when writing or auditing backtest code, to ensure no signal or decision uses information unavailable at the decision timestamp, starting with a bar's own close. Universe-selection lookahead is backtest-look-ahead-in-universe-selection.
+- [manim-video](manim-video/SKILL.md) — Manim CE animations: 3Blue1Brown math/algo videos.
+- [map-route](map-route/SKILL.md) — Makes a 3D map video with the real route drawing itself between two places (1080x1920 MP4). Use for /map-route with two places, or any ask to animate a route, trip or directions.
+- [maps](maps/SKILL.md) — Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.
+- [meeting-action-items](meeting-action-items/SKILL.md) — Turn meeting notes into cited decisions, owners, tickets.
+- [microsoft-office](microsoft-office/SKILL.md) — Create, read, and edit Word, PowerPoint, and Excel files.
+- [minimal-graphics](minimal-graphics/SKILL.md) — Explains any idea with simple shapes, moving dots and clean animation, as a 1080x1920 MP4. Use for /minimal-graphics with an idea or question, or any ask for a minimal explainer animation.
+- [neuroskill-bci](neuroskill-bci/SKILL.md) — Use live BCI cognitive and mood state from NeuroSkill.
+- [node-inspect-debugger](node-inspect-debugger/SKILL.md) — Debug Node.js via --inspect + Chrome DevTools Protocol CLI.
+- [nodejs-zero-dependency-server](nodejs-zero-dependency-server/SKILL.md) — Use when building a Node web app without npm packages.
+- [notion](notion/SKILL.md) — Notion API + ntn CLI: pages, databases, markdown, Workers.
+- [obsidian](obsidian/SKILL.md) — Read, search, create, and edit notes in the Obsidian vault.
+- [opencode](opencode/SKILL.md) — Delegate coding to OpenCode CLI (features, PR review).
+- [overfitting-prevention](overfitting-prevention/SKILL.md) — Use when evaluating backtest overfitting.
+- [p5js](p5js/SKILL.md) — p5.js sketches: gen art, shaders, interactive, 3D.
+- [pdf](pdf/SKILL.md) — PDF files: create, read, merge, fill, OCR, edit text.
+- [popular-web-designs](popular-web-designs/SKILL.md) — 54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.
+- [position-sizing](position-sizing/SKILL.md) — Use when studying trading position sizing.
+- [powerpoint](powerpoint/SKILL.md) — Create, read, edit .pptx decks with python-pptx.
+- [product-price-monitor](product-price-monitor/SKILL.md) — Watch product, flight, or listing prices; alert on target.
+- [python-debugpy](python-debugpy/SKILL.md) — Debug Python: pdb REPL + debugpy remote (DAP).
+- [rea-video](rea-video/SKILL.md) — 逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）和用户真实素材，拆解人声、背景音乐、音效（卡在哪个画面事件上）与剪辑节奏，并给出可执行的复刻方案（可用 capsule-cinema、ChatCut 等复刻）；也能抓魔术揭秘、反转、高潮、穿帮等特殊时刻，出逐帧图解和慢放。当用户给出参考视频、问"这条视频怎么做的 / 是不是 AI / 用了什么素材 / 怎么复刻 / 想二创或做一条同款 / 魔术怎么变的 / 抓高光"时使用。Use when the user shares a reference video and asks how it was made, whether it is AI, what footage it uses, how to remake it, or how a magic trick works; reply in the user's language.
+- [reddit-reading](reddit-reading/SKILL.md) — Read Reddit: subreddits, search, threads, users. No browser.
+- [reference-code-rebuild](reference-code-rebuild/SKILL.md) — Rebuild a reference video's look and rhythm in code.
+- [requesting-code-review](requesting-code-review/SKILL.md) — Pre-commit review: security scan, quality gates, auto-fix.
+- [scheduled-job-automation](scheduled-job-automation/SKILL.md) — Use when a recurring job must run without an agent.
+- [sdlc-review](sdlc-review/SKILL.md) — Review Kanban handoffs and route verified outcomes.
+- [selfhosted-llm-gateway](selfhosted-llm-gateway/SKILL.md) — Use when deploying or fixing a self-hosted LLM gateway.
+- [shot-director](shot-director/SKILL.md) — Plan, write and review shots like a film director. Use whenever a video is being planned, prompted or critiqued, including AI video generation prompts (Sora, Veo, Kling, Runway, Seedance, Hailuo and similar), storyboards, shot lists, animatics, HyperFrames or Remotion compositions, camera notes on a cut, or any request for something \"cinematic\". Turns vague adjectives into executable camera instructions: 22 camera moves with example prompts, prompt templates, cheat sheets by feeling and by scene task, a failure checklist, and Nolan-style direction of time and space (scale, screen direction, converging timelines, rhythm).
+- [simplify-code](simplify-code/SKILL.md) — Parallel 4-agent cleanup of recent code changes.
+- [songsee](songsee/SKILL.md) — Audio spectrograms/features (mel, chroma, MFCC) via CLI.
+- [songwriting-and-ai-music](songwriting-and-ai-music/SKILL.md) — Songwriting craft and Suno AI music prompts.
+- [spike](spike/SKILL.md) — Throwaway experiments to validate an idea before build.
+- [stick-figure](stick-figure/SKILL.md) — Turns an idea or question into a cartoon explainer acted out by stick figures, pets and props, as a 1080x1920 MP4. Use for /stick-figure or any ask for a stick-figure animation.
+- [still-to-film](still-to-film/SKILL.md) — Turn still images (AI-generated or photos) into a cinematic film with real camera moves instead of a slideshow. Use when someone wants to animate stills, make a trailer or short from images, add depth/parallax to a picture, make a \"2.5D\" or \"Ken Burns but better\" shot, cut stills to music, or finish/grade a film made from stills. Pipeline: plates (4x upscale + depth maps) -> beat-grid animatic -> WebGL depth-parallax shots in HyperFrames with motion inside the frame (sprites, water, energy pulses) -> optional Blender CG inserts -> per-shot grade and film finish -> flash/loudness QA. Pairs with the shot-director skill for planning and camera language.
+- [systematic-debugging](systematic-debugging/SKILL.md) — 4-phase root cause debugging: understand bugs before fixing.
+- [teams-meeting-pipeline](teams-meeting-pipeline/SKILL.md) — Teams meeting summaries, job replay, Graph subscriptions.
+- [test-driven-development](test-driven-development/SKILL.md) — TDD: enforce RED-GREEN-REFACTOR, tests before code.
+- [three-explainer](three-explainer/SKILL.md) — Plan, build, review, and render narrated explainer videos with Remotion, Three.js, and React Three Fiber. Use for technical animations, mechanism cutaways, and educational visualizations.
+- [threejs-animation](threejs-animation/SKILL.md) — Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips.
+- [threejs-asset-pipeline](threejs-asset-pipeline/SKILL.md) — Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. Use when compressing, optimizing or validating 3D models before loading them.
+- [threejs-fundamentals](threejs-fundamentals/SKILL.md) — Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scratch, configuring a camera or renderer, handling resize, or arranging objects.
+- [threejs-geometry](threejs-geometry/SKILL.md) — Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data, custom meshes, instanced meshes, or point clouds.
+- [threejs-interaction](threejs-interaction/SKILL.md) — Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera controls, or making scene objects interactive.
+- [threejs-lighting](threejs-lighting/SKILL.md) — Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting up image-based lighting, or dimming an environment map.
+- [threejs-loaders](threejs-loaders/SKILL.md) — Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL.
+- [threejs-materials](threejs-materials/SKILL.md) — Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior.
+- [threejs-performance](threejs-performance/SKILL.md) — Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing, batching and LOD, fill rate, shadows, CPU work per frame, shader stalls and GPU compute for particles, WebGL or WebGPU with TSL. Use when a scene is slow, janks or exceeds memory.
+- [threejs-postprocessing](threejs-postprocessing/SKILL.md) — Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL.
+- [threejs-react-three-fiber](threejs-react-three-fiber/SKILL.md) — Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js.
+- [threejs-shaders](threejs-shaders/SKILL.md) — Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL.
+- [threejs-textures](threejs-textures/SKILL.md) — Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, render targets or texture optimization; on WebGL or with WebGPU and TSL.
+- [trading-archive-catalog](trading-archive-catalog/SKILL.md) — Use when searching bundled trading skill archives.
+- [watch](watch/SKILL.md) — Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback), and hands the result to the agent so it can answer questions about what's in the video. With a Gemini API key, Google's agentic video model watches the full video instead.
+- [weekly-review-planning](weekly-review-planning/SKILL.md) — Weekly reset: commitments, stalled work, next-week plan.
+- [whop-store-setup](whop-store-setup/SKILL.md) — Use when creating a Whop product, plan and checkout link.
+- [windows-local-setup](windows-local-setup/SKILL.md) — Use for fetching files or installing toolchains on Windows.
+- [xlsx](xlsx/SKILL.md) — Create, read, edit Excel .xlsx workbooks and CSVs.
+- [xurl](xurl/SKILL.md) — X/Twitter via xurl CLI: raw post search, posting, DM, media.
+- [youtube-content](youtube-content/SKILL.md) — YouTube transcripts to summaries, threads, blogs.
+- [yt-audit](yt-audit/SKILL.md) — Audit a YouTube channel end to end - packaging, consistency, the first fifteen seconds, and what to fix first. Use for "audit my channel", "why isn't my channel growing", "review my videos", or a pasted channel URL.
+- [yt-chapters](yt-chapters/SKILL.md) — Write YouTube chapters from a transcript, validated against YouTube's own rules so they actually render. Use for "add chapters", "timestamps", "break this video into sections".
+- [yt-comment](yt-comment/SKILL.md) — Draft replies to YouTube comments in the creator's voice, triaged by which ones are worth answering. Use for "reply to my comments", "handle the comment section", "someone asked X", or a pasted comment thread.
+- [yt-edit](yt-edit/SKILL.md) — Turn a raw recording's transcript into an edit decision list - dead air, filler cues and retakes, with timecodes. Use for "edit this", "cut the dead space", "tighten this video", "I rambled", or any request to shorten footage from a transcript.
+- [yt-package](yt-package/SKILL.md) — Write and lint the title and thumbnail for a YouTube video as one pairing, checking truncation, duplication and vagueness before publish. Use for "title ideas", "what should I call this", "thumbnail text", "my CTR is bad", packaging, or any request to rename or repackage an existing video.
+- [yt-plan](yt-plan/SKILL.md) — Plan a week or a month of YouTube uploads - what to post, when, and in what order, sized to the creator's actual capacity. Use for "plan my week", "content calendar", "what should I post", "I have no idea what to make next".
+- [yt-retention](yt-retention/SKILL.md) — Read a YouTube Studio audience-retention export and find where viewers actually leave, then say what to change. Use for "why do people stop watching", "my retention is bad", a pasted retention chart or CSV, or "fix my pacing".
+- [yt-script](yt-script/SKILL.md) — Write a YouTube video script from a raw idea - hook options off 21 formulas, scored, then the full spoken script with the retention beats marked. Use whenever the user wants a video script, a hook, an opening line, "what should I say", "write my next video", or is about to record and does not have the first fifteen seconds yet.
+- [yt-seo](yt-seo/SKILL.md) — Write the description, tags and search-facing text for a YouTube video, aimed at the query a real person types. Use for "write my description", "tags", "SEO", "help this video get found", "nobody is finding this".
+- [yt-shorts](yt-shorts/SKILL.md) — Find the Shorts hiding inside a long video and write them, using the transcript to pick self-contained moments. Use for "cut this into shorts", "clip this", "repurpose this video", "what should I clip".
+- [yt-viral](yt-viral/SKILL.md) — Find what is actually working in the user's niche on YouTube and rank it by how far each video beat its own channel, then name the formula. Use for "what's working right now", "find viral videos in my niche", "why did this blow up", competitor research, or a swipe file.

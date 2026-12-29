@@ -1,0 +1,23 @@
+---
+name: elite-video-editor
+description: Use when assembling and checking vertical MP4 edits.
+---
+
+# ELITE_VIDEO_EDITOR
+
+**Use when:** assembling workspace media into a review copy. Apply `policies/excellence.md`. Use the offline FFmpeg pipeline rather than spending model tokens on trimming or muxing.
+
+1. Validate the storyboard. Provide approved local basenames for a voice stem, optional music and SFX stems, and each still or clip. Keep a rights and provenance note for each source. Choose a motion or cut because it clarifies the spoken beat, not to hide weak content.
+2. Use `python -B -m studio render <storyboard.json> <new-output-folder> [--assets <local-folder>]`. The pipeline trims clips, generates a controlled still push-in, normalizes frame geometry, sequences shots, mixes stems under narration, exports SRT and an embedded subtitle track, and probes/decodes the MP4. No external URL or codec installer is needed.
+3. Compare the previous edit with the targeted correction in context. Check continuity, caption timing/safe area, and voice-over-music clarity on two listening setups where possible. Soft subtitles are switchable; burned or animated captions are not implemented here. Add such choices only after testing and approval.
+4. Keep the versioned storyboard, output and QC file together. Preserve other shots and inputs when changing a single scene. Never render over a prior job/version.
+
+If the local encoder reports a frame-buffer allocation failure, compare smaller thread/lookahead limits on the same diagnostic clip before reducing the target resolution. For held RGB stills, do color conversion and square-pixel normalization before `fps=30`, not after: duplicated held frames should reuse converted buffers. Test a real opening excerpt with single-thread decode/scale, limited encoder threads and a short lookahead; then fully decode the resulting edit and verify its frame count. Technical success alone does not establish better picture quality.
+
+For an explicitly authorized one-off horizontal illustrated review, use original lightweight local drawings rather than a dedicated video model when evidence highlights, diagrams and simple character poses can teach the story. Keep the vertical Shorts CLI/schema unchanged; it requires measured audio and 30–45 seconds. On a separate long-form job, use integer frame counts for the cuts. With sparse PNGs and FFmpeg concat, set `option framerate 30` per file, assign each duration from the frame count, add a tail sentinel, and cap the output to the exact frame count. Test cut timing with different colored stills first. Keep editable art, script, source ledger and rights beside the export. If approved narration is unavailable, make it a clearly labeled silent read-along with burned-in captions plus separate estimated SRT, not a fake voice or upload master. Compare decoded frames on both sides of every scene boundary and at held caption cues with the planned stills, and round-trip the SRT against the script. Use measured voice boundaries only once an authorized recording exists.
+
+For a configuration-only long-form compatibility check, use only neutral, synthetic local test shapes and tones. Encode a short multi-scene block and repeat it with stream copy to exercise the target timeline without encoding the entire test from scratch. Mux an independent audio track and caption cues at the start, midpoint and end. Verify exact frame count, full audio/video decode, caption text and timing after extraction, and audio at known cue positions. This verifies the local FFmpeg media path, not long-form support in the studio CLI, real narration sync, editorial quality or authorization to produce.
+
+For an authorized code-only 3D review, try the existing Chromium headless-shell binary in a fresh profile if the regular Windows executable exits before opening DevTools. Capture representative frames before the full export. Expect software WebGL and PNG readback to be slow at native 1080p; benchmark a short range, use a bounded job timeout, and reuse only documented static holds with matching sampled captures. Probe the delivered file for CFR, exact duration, and actual color tags rather than inferring them from encoder arguments. If tags are missing but pixel conversion is correct, use a metadata-only remux and require identical decoded stream hashes before replacing the previous review. Keep estimated voice cues separate from an effects-only MP4.
+
+**Verify:** Reviewable H.264/AAC 1080 × 1920 MP4, 30 fps, measured 30–45 seconds, caption round-trip, full audio/video decode, plus separate editorial listening and visual review before delivery.

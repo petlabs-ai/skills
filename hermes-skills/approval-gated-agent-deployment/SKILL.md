@@ -1,0 +1,26 @@
+---
+name: approval-gated-agent-deployment
+description: Use when staging an isolated agent before launch.
+version: 0.1.0
+author: Hermes Curator
+license: LicenseRef-Private
+platforms: [linux, macos, windows]
+metadata:
+  hermes:
+    tags: [deployment, isolation, approvals, offline-testing]
+    related_skills: [hermes-agent]
+---
+
+# Approval-gated agent deployment
+
+## When to Use
+
+Use for a new Hermes bot or automation workspace that must not affect existing profiles, especially when the user requests a read-only audit first or approves only an offline build. Keep the audit, offline scaffold, isolated runtime launch, account connections, billable tests, and publishing as separate authorization boundaries. Approval for one is not approval for the next.
+
+## Procedure
+
+1. **Audit without booting the agent.** Resolve the actual Hermes home, existing profile names, and the candidate workspace's canonical path. Check for collisions, links or junctions, and available local dependencies. Use local metadata and the installed source/docs to inspect what profile creation, cloning, desktop projects, and gateway registration do when a read-only or offline constraint applies. Do not run a command simply because it sounds read-only: inspect its startup path if it might initialize state, refresh credentials, update the install, or start a gateway. Never open or copy existing credential stores. If runtime choice depends on resources, sample available RAM and commit headroom under the normal workload before recommending a VM. Treat reversible app savings as hypotheses until measured; never buy time with pagefile expansion or stop existing work on an audit approval. Use [runtime readiness](references/runtime-readiness.md) for the read-only probe and boundary acceptance tests. Present knowns, unverified boundaries, the exact proposed write root, and the next permission needed. Wait if the user asked for approval before changes.
+2. **Build only what the current approval covers.** For an offline phase, write the staged identity, skill files, project memory, provider-neutral routing, configuration, workflows, and tests under the authorized root. Keep a staged profile outside any live Hermes profile or skill discovery root; registration and launching are different operations from staging. Do not use a create-and-launch convenience tool for a staging request. Do not clone profiles, import auth, install services, start routines, or use live discovery, account linking, API calls, or publishing in an offline phase. Keep output paths and test writes in scope; prefer in-memory checks if a tool's incidental writes cannot be confined, otherwise stop and ask. Preserve the requested agent count: when the user asks for one bot, give it specialist skills, not more bots or subagents. When a studio legitimately spans several channel bots, keep exactly one shared spending ceiling with per-channel allocations and a bounded execution queue, and leave channels without an approved identity in configuration mode where reservation is refused — see [multi-channel controls](references/multi-channel-shared-controls.md). Add no coordinating bot beyond the channel producers.
+3. **Test the local behavior, not a claim about the live system.** Label fixture results unmistakably and keep their ledger separate from project spending. Exercise the real local routing, validation and processing with fixtures at the unavailable external boundary. For quality-sensitive work, compare meaningful alternatives on explicit criteria and retry only the failing unit for a named reason. For spending, fail closed on missing authorization, unsupported hard limits, unknown quotes, or stale conversion data; do not ship a live transport or flag that can enable it during an offline phase. Use [offline verification](references/offline-verification.md) for metadata audit, ledger, and artifact recipes.
+4. **Report what state actually exists.** List staged versus registered/runtime-tested capabilities separately. Provide the exact workspace and retained file inventory when requested, actual test commands/results, measured artifact properties, and actual versus simulated charges. Identify any protected-state metadata drift separately from your workspace writes. A timestamp is not proof of who changed a file or what changed. Do not claim isolation, live model quality, account benefits, or provider billing enforcement based on offline tests.
+5. **Stop at the current gate.** If resources or isolation are not ready, offer useful owner-supervised work with vetted inputs and fixed local commands, not an unattended agent under the owner's login. A workspace, profile, standard OS account, or shell sandbox does not by itself prove full tool and egress confinement. After separate authorization, test under the actual intended identity before activation: allowed workspace I/O, denied outside canaries, no credential fallback, denied direct egress, and one allowed mock broker route. Require authenticated owner approvals and a persistent stop outside model control; no generic credential-attaching proxy or shared login is a substitute. Verify exact account eligibility, API rights, licensing, and limits rather than treating consumer benefits as transferable. Keep credential issuance, billable calls, team access, and publishing separately approval-gated.
